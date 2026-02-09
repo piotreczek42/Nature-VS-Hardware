@@ -1,0 +1,898 @@
+fileFormatVersion: 2
+guid: 3db372595646db44089726f46f1acac8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2185472608353246101
+    second: robot_0
+  - first:
+      213: 406595380662849328
+    second: robot_1
+  - first:
+      213: 9048603163218632696
+    second: robot_2
+  - first:
+      213: 906260353153848268
+    second: robot_3
+  - first:
+      213: 6732886327496656157
+    second: robot_4
+  - first:
+      213: -2562100750604023829
+    second: robot_5
+  - first:
+      213: -6097834148820079150
+    second: robot_6
+  - first:
+      213: -8950420605552378902
+    second: robot_7
+  - first:
+      213: 3080054511595362480
+    second: robot_8
+  - first:
+      213: -3061072704158400007
+    second: robot_9
+  - first:
+      213: 5211804324953743716
+    second: robot_10
+  - first:
+      213: -1452765673498839341
+    second: robot_11
+  - first:
+      213: -3897745586813925802
+    second: robot_12
+  - first:
+      213: 1943004679998842890
+    second: robot_13
+  - first:
+      213: -2030800898977521404
+    second: robot_14
+  - first:
+      213: 8188688131724023657
+    second: robot_15
+  - first:
+      213: -8041094287190158322
+    second: robot_16
+  - first:
+      213: -2663084662440257330
+    second: robot_17
+  - first:
+      213: 7411780134773404509
+    second: robot_18
+  - first:
+      213: -844668431924612936
+    second: robot_19
+  - first:
+      213: -4424891044640469896
+    second: robot_20
+  - first:
+      213: 8374479288940417581
+    second: robot_21
+  - first:
+      213: 4398681617496374052
+    second: robot_22
+  - first:
+      213: 7559095904461564964
+    second: robot_23
+  - first:
+      213: 6091182311189437635
+    second: robot_24
+  - first:
+      213: 2703592478723580032
+    second: robot_25
+  - first:
+      213: -5848859879300408506
+    second: robot_26
+  - first:
+      213: 8308157977421843365
+    second: robot_27
+  - first:
+      213: 1382846037051021304
+    second: robot_28
+  - first:
+      213: -2738109974094832298
+    second: robot_29
+  - first:
+      213: -334267660508199952
+    second: robot_30
+  - first:
+      213: -9044680818913059830
+    second: robot_31
+  - first:
+      213: -2759441817930787816
+    second: robot_32
+  - first:
+      213: 1965372026027311850
+    second: robot_33
+  - first:
+      213: -2217611026471030096
+    second: robot_34
+  - first:
+      213: -4603109684311048047
+    second: robot_35
+  - first:
+      213: 4465076393933366684
+    second: robot_36
+  - first:
+      213: -5547222563176121264
+    second: robot_37
+  - first:
+      213: 1383940746933972319
+    second: robot_38
+  - first:
+      213: 1590238301306162623
+    second: robot_39
+  - first:
+      213: 7893224175850452659
+    second: robot_40
+  - first:
+      213: 7401854970606625920
+    second: robot_41
+  - first:
+      213: 2770420278168172326
+    second: robot_42
+  - first:
+      213: 7458939639924052702
+    second: robot_43
+  - first:
+      213: -3337336127898409268
+    second: robot_44
+  - first:
+      213: -4852389811123279339
+    second: robot_45
+  - first:
+      213: 8364255361371106876
+    second: robot_46
+  - first:
+      213: 4759535413261449944
+    second: robot_47
+  - first:
+      213: 1918374472910485801
+    second: robot_48
+  - first:
+      213: 8106215453165647395
+    second: robot_49
+  - first:
+      213: 1164263628690603700
+    second: robot_50
+  - first:
+      213: 5240350578322888517
+    second: robot_51
+  - first:
+      213: -180914186963859665
+    second: robot_52
+  - first:
+      213: -1107138322995742004
+    second: robot_53
+  - first:
+      213: 1364442839750863969
+    second: robot_54
+  - first:
+      213: -7326190486002968211
+    second: robot_55
+  - first:
+      213: -838929401449147184
+    second: robot_56
+  - first:
+      213: 5351728322088749636
+    second: robot_57
+  - first:
+      213: -2635196698263181332
+    second: robot_58
+  - first:
+      213: -2877233869555429790
+    second: robot_59
+  - first:
+      213: 8922197342235904949
+    second: robot_60
+  - first:
+      213: -8558180627278277060
+    second: robot_61
+  - first:
+      213: -298585413558407862
+    second: robot_62
+  - first:
+      213: -1262483924799304956
+    second: robot_63
+  - first:
+      213: -1522564503710410904
+    second: robot_64
+  - first:
+      213: -5954391815833112826
+    second: robot_65
+  - first:
+      213: 7892675197163961872
+    second: robot_66
+  - first:
+      213: 3499503234034161059
+    second: robot_67
+  - first:
+      213: -8044632417746675910
+    second: robot_68
+  - first:
+      213: 4561537982791512987
+    second: robot_69
+  - first:
+      213: -3776981833433924588
+    second: robot_70
+  - first:
+      213: -5711018438074337382
+    second: robot_71
+  - first:
+      213: 8990354303749917747
+    second: robot_72
+  - first:
+      213: 212161228480425233
+    second: robot_73
+  - first:
+      213: -8836609370767191194
+    second: robot_74
+  - first:
+      213: 7599508596450580463
+    second: robot_75
+  - first:
+      213: 4969879268352203674
+    second: robot_76
+  - first:
+      213: -6020364537780544610
+    second: robot_77
+  - first:
+      213: 4449481173074836347
+    second: robot_78
+  - first:
+      213: -1580884933472873379
+    second: robot_79
+  - first:
+      213: 689644879688827944
+    second: robot_80
+  - first:
+      213: -7461142882340625420
+    second: robot_81
+  - first:
+      213: -6240605673249491115
+    second: robot_82
+  - first:
+      213: 286219813953461386
+    second: robot_83
+  - first:
+      213: -1904657531801319237
+    second: robot_84
+  - first:
+      213: -1216244471261230076
+    second: robot_85
+  - first:
+      213: 8494320308332019563
+    second: robot_86
+  - first:
+      213: -1321088503833355857
+    second: robot_87
+  - first:
+      213: -2850558595829839969
+    second: robot_88
+  - first:
+      213: -3001315321407117570
+    second: robot_89
+  - first:
+      213: 3395292673526987024
+    second: robot_90
+  - first:
+      213: -8700450970997928578
+    second: robot_91
+  - first:
+      213: -8885563493821139759
+    second: robot_92
+  - first:
+      213: 7966680980417515610
+    second: robot_93
+  - first:
+      213: -5240141635465760273
+    second: robot_94
+  - first:
+      213: -491753714172402557
+    second: robot_95
+  - first:
+      213: 3627905192195506
+    second: robot_96
+  - first:
+      213: -8562001927928770870
+    second: robot_97
+  - first:
+      213: 2567089900321393030
+    second: robot_98
+  - first:
+      213: -1093924749131756316
+    second: robot_99
+  - first:
+      213: -5374289133420103001
+    second: robot_100
+  - first:
+      213: -7577841286573120285
+    second: robot_101
+  - first:
+      213: -311811131742609148
+    second: robot_102
+  - first:
+      213: -3600406340378748528
+    second: robot_103
+  - first:
+      213: -3466688031019346821
+    second: robot_104
+  - first:
+      213: -3375837178559470143
+    second: robot_105
+  - first:
+      213: -1107461239443110305
+    second: robot_106
+  - first:
+      213: 906618979226902285
+    second: robot_107
+  - first:
+      213: -6073464750943540400
+    second: robot_108
+  - first:
+      213: 5652398227870219866
+    second: robot_109
+  - first:
+      213: -1877403383851650213
+    second: robot_110
+  - first:
+      213: 6962027465718248459
+    second: robot_111
+  - first:
+      213: 3464237345157259045
+    second: robot_112
+  - first:
+      213: 2236765569253225647
+    second: robot_113
+  - first:
+      213: 4661849121768112412
+    second: robot_114
+  - first:
+      213: -8648144061677218090
+    second: robot_115
+  - first:
+      213: 7864122585748273928
+    second: robot_116
+  - first:
+      213: 8733640574260220823
+    second: robot_117
+  - first:
+      213: -1430674983712745243
+    second: robot_118
+  - first:
+      213: 4109009438285702365
+    second: robot_119
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: robot_68
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 304
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a371e973079bb5090800000000000000
+      internalID: -8044632417746675910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_69
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 304
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b937db590a6dd4f30800000000000000
+      internalID: 4561537982791512987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_70
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 304
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c3117a807759bc0800000000000000
+      internalID: -3776981833433924588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_71
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 304
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a977fd42df26eb0b0800000000000000
+      internalID: -5711018438074337382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_72
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 304
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c0be73b9724cc70800000000000000
+      internalID: 8990354303749917747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_73
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 304
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11dafa2638fb1f200800000000000000
+      internalID: 212161228480425233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_74
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 304
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 663988c789e0e5580800000000000000
+      internalID: -8836609370767191194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_75
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 304
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe7d6f6fdc0e67960800000000000000
+      internalID: 7599508596450580463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_76
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 304
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b16beecde88f440800000000000000
+      internalID: 4969879268352203674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_77
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 304
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b5b33a95e537ca0800000000000000
+      internalID: -6020364537780544610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_78
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 304
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7bf9e37d8bbfbd30800000000000000
+      internalID: 4449481173074836347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_79
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 304
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54159567819f0ae0800000000000000
+      internalID: -1580884933472873379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robot_0
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 300
+        width: 218
+        height: 31
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a7d03c0d4ef26d428d3d0eb101db2e9
+      internalID: -2185472608353246101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5711c84b24a19404fbc08046e74f6f98
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":16.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      robot_0: -2185472608353246101
+      robot_1: 406595380662849328
+      robot_10: 5211804324953743716
+      robot_100: -5374289133420103001
+      robot_101: -7577841286573120285
+      robot_102: -311811131742609148
+      robot_103: -3600406340378748528
+      robot_104: -3466688031019346821
+      robot_105: -3375837178559470143
+      robot_106: -1107461239443110305
+      robot_107: 906618979226902285
+      robot_108: -6073464750943540400
+      robot_109: 5652398227870219866
+      robot_11: -1452765673498839341
+      robot_110: -1877403383851650213
+      robot_111: 6962027465718248459
+      robot_112: 3464237345157259045
+      robot_113: 2236765569253225647
+      robot_114: 4661849121768112412
+      robot_115: -8648144061677218090
+      robot_116: 7864122585748273928
+      robot_117: 8733640574260220823
+      robot_118: -1430674983712745243
+      robot_119: 4109009438285702365
+      robot_12: -3897745586813925802
+      robot_13: 1943004679998842890
+      robot_14: -2030800898977521404
+      robot_15: 8188688131724023657
+      robot_16: -8041094287190158322
+      robot_17: -2663084662440257330
+      robot_18: 7411780134773404509
+      robot_19: -844668431924612936
+      robot_2: 9048603163218632696
+      robot_20: -4424891044640469896
+      robot_21: 8374479288940417581
+      robot_22: 4398681617496374052
+      robot_23: 7559095904461564964
+      robot_24: 6091182311189437635
+      robot_25: 2703592478723580032
+      robot_26: -5848859879300408506
+      robot_27: 8308157977421843365
+      robot_28: 1382846037051021304
+      robot_29: -2738109974094832298
+      robot_3: 906260353153848268
+      robot_30: -334267660508199952
+      robot_31: -9044680818913059830
+      robot_32: -2759441817930787816
+      robot_33: 1965372026027311850
+      robot_34: -2217611026471030096
+      robot_35: -4603109684311048047
+      robot_36: 4465076393933366684
+      robot_37: -5547222563176121264
+      robot_38: 1383940746933972319
+      robot_39: 1590238301306162623
+      robot_4: 6732886327496656157
+      robot_40: 7893224175850452659
+      robot_41: 7401854970606625920
+      robot_42: 2770420278168172326
+      robot_43: 7458939639924052702
+      robot_44: -3337336127898409268
+      robot_45: -4852389811123279339
+      robot_46: 8364255361371106876
+      robot_47: 4759535413261449944
+      robot_48: 1918374472910485801
+      robot_49: 8106215453165647395
+      robot_5: -2562100750604023829
+      robot_50: 1164263628690603700
+      robot_51: 5240350578322888517
+      robot_52: -180914186963859665
+      robot_53: -1107138322995742004
+      robot_54: 1364442839750863969
+      robot_55: -7326190486002968211
+      robot_56: -838929401449147184
+      robot_57: 5351728322088749636
+      robot_58: -2635196698263181332
+      robot_59: -2877233869555429790
+      robot_6: -6097834148820079150
+      robot_60: 8922197342235904949
+      robot_61: -8558180627278277060
+      robot_62: -298585413558407862
+      robot_63: -1262483924799304956
+      robot_64: -1522564503710410904
+      robot_65: -5954391815833112826
+      robot_66: 7892675197163961872
+      robot_67: 3499503234034161059
+      robot_68: -8044632417746675910
+      robot_69: 4561537982791512987
+      robot_7: -8950420605552378902
+      robot_70: -3776981833433924588
+      robot_71: -5711018438074337382
+      robot_72: 8990354303749917747
+      robot_73: 212161228480425233
+      robot_74: -8836609370767191194
+      robot_75: 7599508596450580463
+      robot_76: 4969879268352203674
+      robot_77: -6020364537780544610
+      robot_78: 4449481173074836347
+      robot_79: -1580884933472873379
+      robot_8: 3080054511595362480
+      robot_80: 689644879688827944
+      robot_81: -7461142882340625420
+      robot_82: -6240605673249491115
+      robot_83: 286219813953461386
+      robot_84: -1904657531801319237
+      robot_85: -1216244471261230076
+      robot_86: 8494320308332019563
+      robot_87: -1321088503833355857
+      robot_88: -2850558595829839969
+      robot_89: -3001315321407117570
+      robot_9: -3061072704158400007
+      robot_90: 3395292673526987024
+      robot_91: -8700450970997928578
+      robot_92: -8885563493821139759
+      robot_93: 7966680980417515610
+      robot_94: -5240141635465760273
+      robot_95: -491753714172402557
+      robot_96: 3627905192195506
+      robot_97: -8562001927928770870
+      robot_98: 2567089900321393030
+      robot_99: -1093924749131756316
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
